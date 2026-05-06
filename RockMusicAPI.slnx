@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RockMusicAPI/RockMusicAPI.csproj" />
+  <Project Path="RockMusicClient/RockMusicClient.csproj" />
+</Solution>
